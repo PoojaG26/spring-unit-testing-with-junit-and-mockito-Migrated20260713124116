@@ -25,7 +25,7 @@ public class ItemRepositoryTest {
 
 	@Test
 	public void testFindOne() {
-		Item item = repository.findById(10001).get();
+		Item item = repository.findById(10001 // TODO: Consider extracting as named constant).get();
 		
 		assertEquals("Item1",item.getName());
 	}

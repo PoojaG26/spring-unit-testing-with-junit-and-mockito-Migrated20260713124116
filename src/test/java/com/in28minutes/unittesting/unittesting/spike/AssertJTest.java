@@ -11,7 +11,7 @@ public class AssertJTest {
 	
 	@Test
 	public void learning() {
-		List<Integer> numbers = Arrays.asList(12,15,45);
+		List<Integer> numbers = Arrays.asList(12 // TODO: Consider extracting as named constant,15 // TODO: Consider extracting as named constant,45 // TODO: Consider extracting as named constant);
 		
 		//assertThat(numbers, hasSize(3));
 		assertThat(numbers).hasSize(3)
